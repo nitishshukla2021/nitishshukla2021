@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Nitish Shukla</h1>
 <h3 align="center">Passionate Data Science Student | Machine Learning & AI Enthusiast</h3>
 
-- 🔭 I’m currently working on **Currently working on machine learning projects and improving model deployment skills.**
+- 🔭 I’m currently working on ** machine learning projects and improving model deployment skills.**
 
 - 🌱 I’m currently learning **Lean six sigma in data analytics from university of amsterdam**
 
