@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Nitish Shukla</h1>
+<h1 align="center">Hi, I'm Nitish Shukla</h1>
 <h3 align="center">Passionate Data Science Student | Machine Learning & AI Enthusiast</h3>
 
 - 🔭 I’m currently working on  machine learning projects and improving model deployment skills.
@@ -9,7 +9,7 @@
 
 - 👨‍💻 All of my projects are available at [nitishshukla2021](nitishshukla2021)
 
-- 💬 Ask me about **Ask me about machine learning, deep learning, and end-to-end ML projects.**
+- 💬**Ask me about machine learning, deep learning, and end-to-end ML projects.**
 
 - 📫 How to reach me **nitishshukla673@gmai.com**
 
